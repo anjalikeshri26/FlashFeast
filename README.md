@@ -157,8 +157,8 @@ Make sure you have installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd flashfeast
+git clone https://github.com/anjalikeshri26/FlashFeast.git
+cd FlashFeast
 ```
 
 ### 2. Start PostgreSQL and Redis
